@@ -1,0 +1,154 @@
+@media only screen and (max-width: 991px) {
+    /*! Container */
+    .container {
+      width: 90%;
+    }
+  
+    /*! Navigation menu */
+    .main-navigation {
+      display: none;
+    }
+  
+    /*! Main-section */
+    .main-section__image {
+      display: none;
+    }
+  
+    .main-section > div {
+      width: 100%;
+    }
+  
+    /*! Statistics */
+    .statistics {
+      padding-top: 1rem;
+      text-align: center;
+    }
+  
+    /*! About me section */
+    .about-me {
+      padding: 1.5rem;
+    }
+  
+    .about-me > div {
+      width: 100%;
+    }
+  
+    .about-me__image img {
+      display: none;
+    }
+  
+    /*! Services section */
+    .services {
+      padding: 1.5rem;
+    }
+  
+    .service-card {
+      width: 45%;
+      margin-bottom: 20px;
+    }
+  
+    /*! Clients */
+    .clients {
+      padding: 1.5rem 0;
+    }
+  
+    .client-item > div {
+      width: 100%;
+      float: none;
+    }
+  
+    /*! Blog */
+    .blog {
+      padding: 1.5rem 0;
+    }
+  
+    .blog-item {
+      width: 45%;
+      margin-bottom: 30px;
+    }
+  
+    /*! Partners */
+    .partners {
+      padding: 1.5rem 0;
+    }
+  
+    .partner {
+      display: block;
+      padding: 0;
+      text-align: center;
+      margin-bottom: 10px;
+    }
+  
+    .half-row{
+      width: 100%;
+    }
+  
+    .contact__firstname, .contact__email{
+      padding: 0;
+    }
+  
+    /*! Footer */
+    /* display: none; */
+    /* .footer__navigation {
+    } */
+  }
+  
+  @media only screen and (max-width: 767px) {
+    .container {
+      width: 92%;
+    }
+  
+    /*! Main-banner */
+    .main-banner {
+      background: none;
+      min-height: auto;
+    }
+  
+    .main-section__action {
+      display: none;
+    }
+  
+    .main-section__introduction {
+      font-size: 3rem;
+    }
+  
+    /*! Statistics section */
+    .statistics__item {
+      width: 100%;
+      margin-bottom: 20px;
+      margin-right: 0;
+      box-sizing: border-box;
+    }
+  
+    .service-card {
+      width: 100%;
+      margin-right: 0;
+      margin-bottom: 20px;
+    }
+  
+    /*! Portfolio */
+    .portfolio {
+      padding: 1.5rem 0;
+    }
+  
+    .portfolio-item {
+      width: 100%;
+    }
+    .portfolio-item-2,
+    .portfolio-item-3 {
+      position: static;
+    }
+  
+    /*! Blog */
+    .blog-item {
+      width: 100%;
+      margin-right: 0;
+      margin-bottom: 30px;
+    }
+  
+    /*! Footer */
+    .footer__navigation {
+      display: none;
+    }
+  }
+  

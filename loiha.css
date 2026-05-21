@@ -1,0 +1,625 @@
+/* 1 - qism boshlandi */
+/* ! Core styles */
+body {
+    margin: 0;
+     font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+    font-variation-settings:
+      "wdth" 100;
+  }
+  
+  .container {
+    width: 1140px;
+    margin: 0 auto;
+  }
+  
+  .to-uppercase {
+    text-transform: uppercase;
+  }
+  
+  .clearfix {
+    clear: both;
+  }
+  
+  .section-subtitle {
+    letter-spacing: 2px;
+    font-weight: 500;
+    margin-bottom: 20px;
+    color: #797979;
+    text-transform: uppercase;
+  }
+  
+  .section-title {
+    margin-top: 5px;
+    font-size: 42px;
+    font-weight: 700;
+    text-transform: capitalize;
+    color: #05364d;
+  }
+  
+  .button {
+    border: none;
+    /* chapdan o'nga qarab ranglar ni o'zgartiradi */
+    background: linear-gradient(to right, #1345e6 0%, #ed239f 51%, #1345e6 100%);
+    background-size: 200% auto;
+    color: #eeeeee;
+    font-weight: 500;
+    font-size: 16px;
+    padding: 20px 40px;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+  
+  .button:hover {
+    background-position: right bottom;
+  }
+  
+  /*! Blur-line */
+  .blur-line {
+    display: inline-block;
+    position: relative;
+    top: -2px;
+    margin-left: 5px;
+    width: 80px;
+    height: 4px;
+    background-color: rgba(237, 35, 159, 0.6);
+    filter: blur(4px);
+    border-radius: 5px;
+  }
+  
+  /* ! Main header styles */
+  
+  .main-header {
+    position: fixed;
+    z-index: 99999;
+    background-color: white;
+    border-bottom: 1px solid #e0e0e0;
+    padding-left: 0;
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .main-header__brand {
+    display: inline-block;
+    vertical-align: middle;
+  }
+  
+  .main-header__brand img {
+    width: 70px;
+  }
+  
+  .header-img {
+    padding-top: 10px;
+  }
+  
+  .main-navigation {
+    display: inline-block;
+    /* display: none; */
+    vertical-align: middle;
+  }
+  
+  .main-navigation__item {
+    display: inline-block;
+    padding: 10px;
+  }
+  
+  .main-navigation__item a {
+    color: #05364d;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: 700;
+  }
+  
+  .main-navigation__item a:hover {
+    color: #efb6df;
+  }
+  
+  .main-navigation__item.active a {
+    color: #efb6df;
+  }
+  
+  /* 1 - qism tugadi */
+  /* ! Main section styles */
+  
+  .main-banner {
+    /* rasm 1 ta bo'ladi va orqa fonga to'liq joylashadi (top center) tepadan boshlab o'rtaga joylashadi degani */
+    background: url(../home-banner.png) no-repeat top center;
+    background-position: center;
+    /* orqa fonni butunlay qoplaydi (cover) */
+    background-size: cover;
+    min-height: 890px;
+  }
+  
+  .main-section {
+    padding: 100px 30px;
+  }
+  
+  /* ! main section > div farzandlariga degani  */
+  .main-section > div {
+    width: 50%;
+    float: left;
+  }
+  
+  .main-section__image {
+    text-align: right;
+  }
+  
+  .main-section__welcome {
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+    color: #797979;
+  }
+  
+  .main-section__introduction {
+    margin-top: 20px;
+    font-size: 60px;
+    font-weight: 500;
+    margin-bottom: 20px;
+    color: #05364e;
+  }
+  
+  .main-section__position {
+    color: #05364e;
+    font-size: 24px;
+    font-weight: 300px;
+    margin-bottom: 20px;
+  }
+  
+  .main-section__social-networks a {
+    color: #8fa1aa;
+    font-size: 20px;
+    display: inline-block;
+    margin-right: 12x;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  
+  .main-section__social-networks a:hover i {
+    color: #1c44e4;
+  }
+  
+  .main-section__action {
+    margin-top: 30px;
+  }
+  
+  /* ! Statistics section */
+  .statistics {
+    padding-top: 100px;
+  }
+  .statistics__item {
+    display: inline-block;
+    background-color: #f8faff;
+    text-align: center;
+    padding: 5px 10px;
+    margin-right: 20px;
+    width: 150px;
+  }
+  
+  .statistics__number {
+    font-size: 27px;
+    margin-bottom: 5px;
+    background: linear-gradient(90deg, #1345e6 0%, #ed239f 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  
+  .statistics__title {
+    font-size: 16px;
+    color: #797979;
+    font-weight: 300;
+  }
+  
+  /* ! About me section */
+  .about-me {
+    padding: 100px 0;
+  }
+  
+  .about-me > div {
+    width: 50%;
+    float: left;
+  }
+  
+  .about-me__image img {
+    width: 90%;
+  }
+  
+  .about-me__description {
+    font-size: 14px;
+    font-weight: 300;
+    color: #797979;
+    line-height: 28px;
+  }
+  
+  .about-me__action {
+    margin-top: 40px;
+  }
+  
+  /* ! Services-section-styless */
+  
+  .services {
+    padding-top: 100px;
+  }
+  
+  .service-card {
+    display: inline-block;
+    width: 30%;
+    padding: 60px 30px;
+    background-color: #f8faff;
+    margin-right: 3%;
+    text-align: center;
+    box-sizing: border-box;
+  }
+  
+  .services__cards {
+    padding-top: 40px;
+  }
+  
+  .service-card__title {
+    color: #05364d;
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+  }
+  
+  .service-card__description {
+    font-size: 14px;
+    line-height: 28px;
+    font-weight: 300;
+    color: #797979;
+  }
+  
+  .service-card__link {
+    font-size: 13px;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: #05364d;
+    text-decoration: none;
+  }
+  
+  .service-card:hover {
+    background-color: #5f30ff;
+  }
+  
+  .service-card:hover .service-card__title,
+  .service-card:hover .service-card__description,
+  .service-card:hover .service-card__link {
+    color: #ffffff;
+  }
+  
+  /* Clients section styles */
+  
+  .clients {
+    padding-top: 100px;
+  }
+  
+  .client-item > div {
+    width: 50%;
+    float: left;
+    box-sizing: border-box;
+  }
+  
+  .client-item__image img {
+    width: 100%;
+  }
+  
+  .client-item__info {
+    padding-top: 50px;
+    padding-left: 50px;
+  }
+  
+  .client-item__name {
+    font-size: 20px;
+    margin-bottom: 4px;
+  }
+  
+  .client-item__description {
+    font-size: 14px;
+    font-weight: 300;
+    color: #5b6d75;
+  }
+  
+  .client-item__review {
+    font-size: 14px;
+    line-height: 28px;
+    font-weight: 300;
+    color: #5b6d75;
+  }
+  
+  .client-item__rate {
+    color: #ffd805;
+  }
+  
+  .disabled {
+    color: #aeb9be;
+  }
+  
+  /* ! Portfolio section styless */
+  .portfolio {
+    padding: 100px 0;
+  }
+  
+  .portfolio-filters {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 50px;
+  }
+  
+  .portfolio-filters li.active,
+  .portfolio-filters li:hover {
+    color: #1345e6;
+  }
+  
+  .portfolio-filters li {
+    display: inline-block;
+    margin-right: 40px;
+    font-size: 14px;
+    font-weight: 300;
+    text-transform: uppercase;
+    cursor: pointer;
+  }
+  
+  .portfolio-item {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+    width: 50%;
+    padding: 10px;
+    box-sizing: border-box;
+  }
+  
+  .portfolio-items {
+    position: relative;
+    margin-top: 50px;
+  }
+  
+  .portfolio-item-1 {
+    padding-left: 0;
+  }
+  
+  .portfolio-item-2 {
+    position: absolute;
+    top: 0;
+    right: 0;
+  }
+  
+  .portfolio-item-3 {
+    position: absolute;
+    top: 322px;
+    right: 0;
+  }
+  
+  .portfolio-item__image {
+    width: 100%;
+  }
+  
+  .portfolio-item__overlay {
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    background: rgba(19, 69, 230, 0.9);
+    visibility: hidden;
+    z-index: 1;
+  }
+  
+  .portfolio-item__info {
+    position: absolute;
+    bottom: 44px;
+    left: 80px;
+    color: white;
+    visibility: hidden;
+    z-index: 1;
+  }
+  .portfolio-item__info a {
+    color: white;
+    text-decoration: none;
+  }
+  
+  .portfolio-item:hover .portfolio-item__overlay {
+    visibility: visible;
+    top: 20px;
+    left: 20px;
+  }
+  
+  .portfolio-item:hover .portfolio-item__info {
+    visibility: visible;
+    bottom: 24px;
+    left: 60px;
+  }
+  
+  /*! Blog section styless */
+  .blog {
+    padding-top: 100px;
+  }
+  
+  .blog-items {
+    margin-top: 50px;
+  }
+  
+  .blog-item {
+    display: inline-block;
+    width: 30%;
+    margin-right: 3%;
+    box-sizing: border-box;
+    cursor: pointer;
+  }
+  
+  .blog-item:hover {
+    box-shadow: 0px 10px 20px rgb(5 54 77 / 10%);
+  }
+  
+  .blog-item:hover .blog-item__info {
+    background-color: white;
+  }
+  
+  .blog-item__image img {
+    width: 100%;
+  }
+  
+  .blog-item__info {
+    background-color: #f8faff;
+    padding: 30px;
+    color: #797979;
+  }
+  
+  .blog-item__main-info span {
+    font-size: 14px;
+    margin-right: 30px;
+    font-weight: lighter;
+  }
+  
+  .blog-item__info i {
+    margin-right: 5px;
+  }
+  
+  .blog-item__title {
+    font-size: 20px;
+    margin-top: 20px;
+    margin-bottom: 15px;
+    color: #05364d;
+    font-weight: 700;
+  }
+  
+  .blog-item__description {
+    line-height: 28px;
+    font-weight: lighter;
+    font-size: 15px;
+  }
+  
+  .blog-item__learn-more {
+    font-size: 13px;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: #05364d;
+    cursor: pointer;
+  }
+  
+  .blog-item__learn-more:hover {
+    color: #ed239f;
+  }
+  
+  /*! Partners section styless */
+  
+  .partners {
+    padding-top: 100px;
+    padding-bottom: 100px;
+  }
+  .partner {
+    display: inline-block;
+    padding: 0 20px;
+  }
+  
+  .contact {
+    padding: 100px 20px;
+  }
+  
+  textarea,
+  input {
+    width: 100%;
+    padding: 14px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #f0e9ff;
+    border-radius: 5px;
+    padding-left: 18px;
+    font-size: 13px;
+    background: transparent;
+    color: #495057;
+  }
+  
+  textarea:focus,
+  input:focus {
+    outline: none;
+    /* box-shadow: none; */
+  }
+  
+  .half-row {
+    width: 50%;
+    float: left;
+    box-sizing: border-box;
+  }
+  
+  .contact__firstname {
+    padding-right: 55px;
+  }
+  
+  .contact__email {
+    padding-left: 0.94rem;
+  }
+  
+  .contact__send {
+    margin-top: 30px;
+  }
+  
+  /*! footer section styless */
+  
+  .footer {
+    padding: 100px 0;
+    margin-top: 50px;
+    background-color: #021017;
+    text-align: center;
+  }
+  
+  .footer__brand img {
+    width: 150px;
+    cursor: pointer;
+  }
+  
+  .footer__navigation-items {
+    margin-bottom: 50px;
+  }
+  
+  .footer__navigation-item {
+    display: inline-block;
+    padding: 0 10px;
+    cursor: pointer;
+  }
+  
+  .footer__navigation-item a {
+    color: white;
+    text-decoration: none;
+  }
+  
+  .footer__social {
+    display: inline-block;
+    width: 45px;
+    height: 45px;
+    line-height: 45px;
+    text-align: center;
+    background: #ffffff;
+    border-radius: 36px;
+    color: #05364d;
+    font-size: 16px;
+    margin-right: 12px;
+    cursor: pointer;
+  }
+  
+  .footer__social a {
+    color: #021017;
+  }
+  
+  .footer__social:hover {
+    background: linear-gradient(90deg, #1345e6 0%, #ed239f 100%);
+  }
+  
+  .footer__social:hover i {
+    color: white;
+  }
+  
+  .footer__text {
+    color: #797979;
+  }
+  
+  .footer__text span {
+    color: #a932c7;
+  }
+  

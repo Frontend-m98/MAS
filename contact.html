@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./loiha.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Portfolio - Bog'lanish</title>
+</head>
+
+<body>
+    <!-- ~ Header section -->
+    <header class="main-header">
+        <div class="container">
+            <div class="main-header__brand">
+                <a href="Loiha-vs-Css.html">
+                    <img src="../123.png" class="header-img" alt="Logo" />
+                </a>
+            </div>
+            <nav class="main-navigation">
+                <ul class="main-navigation__items">
+                    <li class="main-navigation__item"><a href="./Loiha-vs-Css.html">Asosiy</a></li>
+                    <li class="main-navigation__item"><a href="#">Men haqimda</a></li>
+                    <li class="main-navigation__item"><a href="#">Xizmatlar</a></li>
+                    <li class="main-navigation__item"><a href="#">Mijozlar</a></li>
+                    <li class="main-navigation__item"><a href="#">Portfolio</a></li>
+                    <li class="main-navigation__item"><a href="#">Blog</a></li>
+                    <li class="main-navigation__item"><a href="#">Sheriklar</a></li>
+                    <li class="main-navigation__item active"><a target="_blank" href="/contact.html">Bog'lanish</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!--~ Form -->
+    <div class="container">
+        <section class="contact">
+            <div class="section-title">Men bilan bog'laning</div>
+            <form action="/server.php" method="get">
+                <textarea name="message" id="" rows="10" placeholder="Xabaringizni kiriting"></textarea>
+                <div class="half-row contact__firstname">
+                    <input type="email" placeholder="Emailingizni kiriting" name="email">
+                </div>
+                <div class="half-row contact__email">
+                    <input type="text" placeholder="Ismingizni kiriting" name="firstname">
+                </div>
+                <input type="text" placeholder="Xat mazmuni" name="subject">
+                <button type="submit" class="button contact__send">Xabar jo'natish</button>
+            </form>
+        </section>
+    </div>
+
+    <!--~ Footer section -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__brand"><img src="../123-removebg-preview.png" alt="Logo" /></div>
+      <nav class="footer__navigation">
+        <ul class="footer__navigation-items">
+          <li class="footer__navigation-item"><a href="#">Asosiy</a></li>
+          <li class="footer__navigation-item"><a href="#">Men haqimda</a></li>
+          <li class="footer__navigation-item"><a href="#">Xizmatlar</a></li>
+          <li class="footer__navigation-item"><a href="#">Mijozlar</a></li>
+          <li class="footer__navigation-item"><a href="#">Portfolio</a></li>
+          <li class="footer__navigation-item"><a href="#">Blog</a></li>
+          <li class="footer__navigation-item"><a href="#">Sheriklar</a></li>
+        </ul>
+      </nav>
+      <ul class="footer__socials">
+        <li class="footer__social"><a href="#"><i class="fab fa-telegram"></i></a></li>
+        <li class="footer__social"><a href="#"><i class="fab fa-instagram"></i></a></li>
+        <li class="footer__social"><a href="#"><i class="fab fa-youtube"></i></a></li>
+        <li class="footer__social"><a href="#"><i class="fab fa-twitter"></i></a></li>
+        <li class="footer__social"><a href="#"><i class="fab fa-facebook"></i></a></li>
+      </ul>
+      <p class="footer__text">
+        Copyright ©2026 All rights reserved | This template is made with by <span>Colorlib</span>
+      </p>
+    </div>
+  </footer>
+</body>
+
+</html>
